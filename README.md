@@ -53,3 +53,9 @@ scripts/install.sh
 
 (XcodeGen + Xcode kell hozzá. Az app a valódi fejlesztői aláírással készül, így a Kisegítő hozzáférés engedély
 újrabuildelés után is megmarad.)
+
+Más fejlesztői fiókkal a `project.yml`-ben a `DEVELOPMENT_TEAM` értékét írd át a sajátodra.
+
+## Licenc
+
+[MIT](LICENSE)
